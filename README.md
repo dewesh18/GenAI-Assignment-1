@@ -4,8 +4,8 @@
 Department of CSE (AIML) · Course: Generative AI Lab · Class: T.Y. Tech
 
 ## Student Information
-- Name: Atharva Kadam
-- PRN Number: 202401110067
+- Name: Dewesh Barapatre
+- PRN Number: 202401110053
 - Batch: A1
 - Date of Submission: 15th August 2026
 
@@ -49,4 +49,4 @@ Implement a feedforward neural network **entirely from scratch in Python**, usin
 GitHub Repository Link: https://github.com/atharva134kadam/gen-ai-ass1
 
 ## Declaration
-I, Atharva Kadam, confirm that the work submitted in this assignment is my own and has been completed following academic integrity guidelines.
+I, Dewesh Barapatre, confirm that the work submitted in this assignment is my own and has been completed following academic integrity guidelines.
